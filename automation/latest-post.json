@@ -1,8 +1,8 @@
 {
-  "title": "Redis Performance Tuning: Pipeline, Slow Log, and What Actually Matters",
-  "description": "Master Redis performance tuning. Learn pipelining, use SLOWLOG & LATENCY DOCTOR, detect big keys, and tune maxclients to fix your latency.",
-  "slug": "redis-performance-tuning-pipeline-slow-log-and-what-actually-matters",
-  "url": "https://bishalregmi.com.np/blog/redis-performance-tuning-pipeline-slow-log-and-what-actually-matters/",
-  "linkedinHook": "Did your Redis P99 latency just spike to hundreds of milliseconds? I've seen it cripple entire services. Here's how you actually debug and fix it.",
-  "linkedinBody": "We all hit Redis performance walls eventually. This post cuts through the noise, showing you how to really optimize your Redis usage with pipelining, diagnose issues with SLOWLOG and LATENCY DOCTOR, and identify critical problems like big keys. It's packed with practical advice to keep your systems blazing fast."
+  "title": "URL Shortener at Scale: The 1 Billion Click Challenge",
+  "description": "Learn to design a URL shortener for massive traffic. Master Base62, distributed IDs, and multi-level caching for peak performance.",
+  "slug": "url-shortener-at-scale-the-1-billion-click-challenge",
+  "url": "https://bishalregmi.com.np/blog/url-shortener-at-scale-the-1-billion-click-challenge/",
+  "linkedinHook": "Most URL shorteners fail when a campaign goes viral. Here's how to build one that laughs at a billion clicks.",
+  "linkedinBody": "I just broke down the architecture of a URL shortener designed for extreme scale. It covers distributed ID generation, clever encoding, and multi-level caching to handle insane traffic spikes without breaking a sweat. If you've ever wondered how bit.ly or t.co work under the hood, this post is for you."
 }
