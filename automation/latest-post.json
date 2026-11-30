@@ -1,8 +1,8 @@
 {
-  "title": "URL Shortener at Scale: The 1 Billion Click Challenge",
-  "description": "Learn to design a URL shortener for massive traffic. Master Base62, distributed IDs, and multi-level caching for peak performance.",
-  "slug": "url-shortener-at-scale-the-1-billion-click-challenge",
-  "url": "https://bishalregmi.com.np/blog/url-shortener-at-scale-the-1-billion-click-challenge/",
-  "linkedinHook": "Most URL shorteners fail when a campaign goes viral. Here's how to build one that laughs at a billion clicks.",
-  "linkedinBody": "I just broke down the architecture of a URL shortener designed for extreme scale. It covers distributed ID generation, clever encoding, and multi-level caching to handle insane traffic spikes without breaking a sweat. If you've ever wondered how bit.ly or t.co work under the hood, this post is for you."
+  "title": "Streaming LLM Responses: A Deep Dive for Production",
+  "description": "Master streaming LLM responses in production. Learn SSE vs WebSockets, token buffering, disconnects, and backpressure for real-time AI apps.",
+  "slug": "streaming-llm-responses-a-deep-dive-for-production",
+  "url": "https://bishalregmi.com.np/blog/streaming-llm-responses-a-deep-dive-for-production/",
+  "linkedinHook": "Ever seen an LLM response just hang, leaving your users frustrated? It's not always the model, it's often how you deliver it.",
+  "linkedinBody": "I wrote about how to stream LLM responses effectively in production. This tackles common issues like blank screens, mid-stream disconnects, and performance bottlenecks, making your AI applications feel instant and reliable."
 }
