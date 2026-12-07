@@ -1,8 +1,8 @@
 {
-  "title": "Streaming LLM Responses: A Deep Dive for Production",
-  "description": "Master streaming LLM responses in production. Learn SSE vs WebSockets, token buffering, disconnects, and backpressure for real-time AI apps.",
-  "slug": "streaming-llm-responses-a-deep-dive-for-production",
-  "url": "https://bishalregmi.com.np/blog/streaming-llm-responses-a-deep-dive-for-production/",
-  "linkedinHook": "Ever seen an LLM response just hang, leaving your users frustrated? It's not always the model, it's often how you deliver it.",
-  "linkedinBody": "I wrote about how to stream LLM responses effectively in production. This tackles common issues like blank screens, mid-stream disconnects, and performance bottlenecks, making your AI applications feel instant and reliable."
+  "title": "Prometheus Deep Dive: Pull Model, TSDB, and PromQL",
+  "description": "Master Prometheus internals from the scraper and WAL to TSDB blocks and PromQL cardinality traps. Written for engineers scaling observability.",
+  "slug": "prometheus-deep-dive-pull-model-tsdb-and-promql",
+  "url": "https://bishalregmi.com.np/blog/prometheus-deep-dive-pull-model-tsdb-and-promql/",
+  "linkedinHook": "Most production Prometheus setups are quietly burning money on memory because nobody understands how the TSDB actually writes blocks.",
+  "linkedinBody": "I broke down the exact architecture of the scrape loop, write-ahead logs, and PromQL cardinality explosions so your metrics pipeline stops paging you at 3 AM."
 }

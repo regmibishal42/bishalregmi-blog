@@ -20,6 +20,7 @@
     "Vector Databases Demystified: HNSW vs IVF vs PQ",
     "Redis Performance Tuning: Pipeline, Slow Log, and What Actually Matters",
     "Designing a URL Shortener That Handles 1 Billion Clicks",
-    "Streaming LLM Responses in Production"
+    "Streaming LLM Responses in Production",
+    "Prometheus Deep Dive: Pull Model, TSDB, and PromQL"
   ]
 }
